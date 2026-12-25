@@ -1,12 +1,12 @@
 # Catalog
 
-The home page that presents the nine demo sites. French, English and Arabic, light and dark, made for phones first.
+The home page that presents the ten demo sites. French, English and Arabic, light and dark, made for phones first.
 
 Live: https://ilyass-sites.ilyass-bd.workers.dev
 
 ![Home](screenshots/home.png)
 
-## The nine sites
+## The ten sites
 
 | Site | Demo | Code |
 |---|---|---|
@@ -19,6 +19,7 @@ Live: https://ilyass-sites.ilyass-bd.workers.dev
 | GymFit | https://gymfit.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/GymFit |
 | Abrar Moto | https://abrar-moto.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/abrar-moto |
 | Abrar Auto | https://abrar-auto.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/abrar-auto |
+| Atlas Rent | https://atlas-rent.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/atlas-rent |
 
 ## Change it
 

@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Neuf sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos et voitures.",
-    "en": "Nine demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop and a car dealer.",
-    "ar": "تسعة مواقع تجريبية لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات."
+    "fr": "Dix sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures et location de voitures.",
+    "en": "Ten demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer and a car rental.",
+    "ar": "عشرة مواقع تجريبية لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -325,6 +325,41 @@
           "زيارات تحجز عبر الإنترنت",
           "السنة والكيلومترات والثمن ظاهرة",
           "أسئلة عبر واتساب"
+        ]
+      }
+    },
+    {
+      "id": "rent",
+      "name": "Atlas Rent",
+      "color": "#ff7a4d",
+      "ink": "#2a0d02",
+      "goal": "bookings",
+      "url": "https://atlas-rent.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Location de voitures",
+        "en": "Car rental",
+        "ar": "كراء السيارات"
+      },
+      "line": {
+        "fr": "Vos jours, puis votre prix.",
+        "en": "Your days, then your price.",
+        "ar": "أيامكم، ثم الثمن."
+      },
+      "gets": {
+        "fr": [
+          "Le prix total avant d’appeler",
+          "Un planning des voitures louées",
+          "Pas de double réservation"
+        ],
+        "en": [
+          "Total price before calling",
+          "A planning board of rented cars",
+          "No double booking"
+        ],
+        "ar": [
+          "الثمن الإجمالي قبل الاتصال",
+          "جدول للسيارات المكراة",
+          "بدون حجز مزدوج"
         ]
       }
     }
