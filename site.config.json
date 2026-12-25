@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Sept sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable et salle de sport.",
-    "en": "Seven demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office and a gym.",
-    "ar": "سبعة مواقع تجريبية لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية."
+    "fr": "Huit sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport et motos.",
+    "en": "Eight demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym and a motorcycle shop.",
+    "ar": "ثمانية مواقع تجريبية لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -255,6 +255,41 @@
           "حصة تجريبية محجوزة في درس",
           "الاشتراكات وأوقات النساء",
           "كل الطلبات في شاشة واحدة"
+        ]
+      }
+    },
+    {
+      "id": "moto",
+      "name": "Abrar Moto",
+      "color": "#111b3c",
+      "ink": "#ffffff",
+      "goal": "bookings",
+      "url": "https://abrar-moto.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Motos",
+        "en": "Motorcycles",
+        "ar": "دراجات نارية"
+      },
+      "line": {
+        "fr": "Le prix affiché sur chaque moto.",
+        "en": "A price tag on every bike.",
+        "ar": "الثمن ظاهر على كل دراجة."
+      },
+      "gets": {
+        "fr": [
+          "Des essais réservés en ligne",
+          "Des questions sur un modèle par WhatsApp",
+          "Deux motos comparées"
+        ],
+        "en": [
+          "Test rides booked online",
+          "Questions about a model on WhatsApp",
+          "Two bikes compared"
+        ],
+        "ar": [
+          "تجارب قيادة تحجز عبر الإنترنت",
+          "أسئلة عن طراز محدد عبر واتساب",
+          "مقارنة بين دراجتين"
         ]
       }
     }

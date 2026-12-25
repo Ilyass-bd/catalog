@@ -1,12 +1,12 @@
 # Catalog
 
-The home page that presents the seven demo sites. French, English and Arabic, light and dark, made for phones first.
+The home page that presents the eight demo sites. French, English and Arabic, light and dark, made for phones first.
 
 Live: https://ilyass-sites.ilyass-bd.workers.dev
 
 ![Home](screenshots/home.png)
 
-## The seven sites
+## The eight sites
 
 | Site | Demo | Code |
 |---|---|---|
@@ -17,6 +17,7 @@ Live: https://ilyass-sites.ilyass-bd.workers.dev
 | Snack Lmenzeh | https://smart-restaurant.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/smart-restaurant |
 | AccOffice | https://accoffice.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/AccOffice |
 | GymFit | https://gymfit.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/GymFit |
+| Abrar Moto | https://abrar-moto.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/abrar-moto |
 
 ## Change it
 
