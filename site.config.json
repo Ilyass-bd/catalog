@@ -1,0 +1,262 @@
+{
+  "name": "Ilyass Badreddine",
+  "role": {
+    "fr": "Sites web pour les commerces",
+    "en": "Websites for local businesses",
+    "ar": "مواقع ويب للمحلات"
+  },
+  "description": {
+    "fr": "Sept sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable et salle de sport.",
+    "en": "Seven demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office and a gym.",
+    "ar": "سبعة مواقع تجريبية لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية."
+  },
+  "whatsappNumber": "+212701146769",
+  "email": "ilyass4work@gmail.com",
+  "sites": [
+    {
+      "id": "coffee",
+      "name": "Abrar Coffee",
+      "color": "#3b2117",
+      "ink": "#f7d9bf",
+      "goal": "orders",
+      "url": "https://abrar-coffee.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Café",
+        "en": "Café",
+        "ar": "مقهى"
+      },
+      "line": {
+        "fr": "Commandez, retirez au comptoir.",
+        "en": "Order ahead, pick up at the counter.",
+        "ar": "اطلبوا واستلموا من الكونتوار."
+      },
+      "gets": {
+        "fr": [
+          "Moins de queue au comptoir",
+          "Une alerte sonore à chaque commande",
+          "La carte avec les prix"
+        ],
+        "en": [
+          "Shorter queues at the counter",
+          "A sound alert for each order",
+          "The menu with prices"
+        ],
+        "ar": [
+          "طابور أقصر عند الكونتوار",
+          "تنبيه صوتي عند كل طلب",
+          "القائمة بالأثمنة"
+        ]
+      }
+    },
+    {
+      "id": "cosmetics",
+      "name": "AB Cosmetics",
+      "color": "#f3d0cc",
+      "ink": "#3b2a2c",
+      "goal": "orders",
+      "url": "https://ab-cosmetics.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Cosmétiques",
+        "en": "Cosmetics",
+        "ar": "مستحضرات التجميل"
+      },
+      "line": {
+        "fr": "Une routine vendue en 3 gestes.",
+        "en": "A routine sold in 3 steps.",
+        "ar": "روتين عناية يباع في 3 خطوات."
+      },
+      "gets": {
+        "fr": [
+          "Plusieurs produits par commande",
+          "La commande arrive sur WhatsApp",
+          "Livraison ou retrait"
+        ],
+        "en": [
+          "More products per order",
+          "The order arrives on WhatsApp",
+          "Delivery or pickup"
+        ],
+        "ar": [
+          "منتجات أكثر في كل طلب",
+          "الطلب يصل عبر واتساب",
+          "توصيل أو استلام"
+        ]
+      }
+    },
+    {
+      "id": "electrotech",
+      "name": "Electrotech",
+      "color": "#141a4a",
+      "ink": "#ffffff",
+      "goal": "orders",
+      "url": "https://electrotech.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Électronique",
+        "en": "Electronics",
+        "ar": "الإلكترونيات"
+      },
+      "line": {
+        "fr": "Le bon accessoire pour le bon téléphone.",
+        "en": "The right accessory for the right phone.",
+        "ar": "الملحق المناسب لهاتفكم."
+      },
+      "gets": {
+        "fr": [
+          "Le client choisit son téléphone",
+          "Seuls les accessoires compatibles",
+          "La commande arrive sur WhatsApp"
+        ],
+        "en": [
+          "The customer picks their phone",
+          "Only accessories that fit",
+          "The order arrives on WhatsApp"
+        ],
+        "ar": [
+          "الزبون يختار هاتفه",
+          "تظهر الملحقات المتوافقة فقط",
+          "الطلب يصل عبر واتساب"
+        ]
+      }
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacie Abrar",
+      "color": "#0d6b64",
+      "ink": "#ffffff",
+      "goal": "visits",
+      "url": "https://pharmacie-abrar.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Pharmacie",
+        "en": "Pharmacy",
+        "ar": "صيدلية"
+      },
+      "line": {
+        "fr": "Horaires, garde et produits.",
+        "en": "Hours, night duty and products.",
+        "ar": "أوقات العمل والمداومة والمنتجات."
+      },
+      "gets": {
+        "fr": [
+          "Ouverte ou fermée, en un coup d’œil",
+          "Le client demande si un produit est disponible",
+          "Sans vente de médicaments en ligne"
+        ],
+        "en": [
+          "Open or closed at a glance",
+          "Customers ask if a product is in stock",
+          "No online sale of medicines"
+        ],
+        "ar": [
+          "مفتوحة أو مغلقة بنظرة واحدة",
+          "الزبون يسأل هل المنتج متوفر",
+          "دون بيع الأدوية عبر الإنترنت"
+        ]
+      }
+    },
+    {
+      "id": "restaurant",
+      "name": "Snack Lmenzeh",
+      "color": "#ffab1a",
+      "ink": "#10183a",
+      "goal": "orders",
+      "url": "https://smart-restaurant.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Snack",
+        "en": "Snack bar",
+        "ar": "سناك"
+      },
+      "line": {
+        "fr": "Commandes en ligne et tableau de bord.",
+        "en": "Online orders and a dashboard.",
+        "ar": "طلبات عبر الإنترنت ولوحة تحكم."
+      },
+      "gets": {
+        "fr": [
+          "Des commandes sans appels",
+          "Les ventes et les meilleurs plats",
+          "Les heures de l’équipe"
+        ],
+        "en": [
+          "Orders without phone calls",
+          "Sales and best dishes",
+          "Staff hours"
+        ],
+        "ar": [
+          "طلبات دون مكالمات",
+          "المبيعات وأحسن الأطباق",
+          "ساعات عمل الفريق"
+        ]
+      }
+    },
+    {
+      "id": "accounting",
+      "name": "AccOffice",
+      "color": "#4527b0",
+      "ink": "#ffffff",
+      "goal": "bookings",
+      "url": "https://accoffice.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Comptable",
+        "en": "Accountant",
+        "ar": "محاسب"
+      },
+      "line": {
+        "fr": "Des demandes de rendez-vous.",
+        "en": "More appointment requests.",
+        "ar": "طلبات مواعيد أكثر."
+      },
+      "gets": {
+        "fr": [
+          "Les échéances du mois",
+          "Une estimation du prix",
+          "Contact en un toucher"
+        ],
+        "en": [
+          "This month’s deadlines",
+          "A price estimate",
+          "Contact in one tap"
+        ],
+        "ar": [
+          "مواعيد التصريح لهذا الشهر",
+          "تقدير للثمن",
+          "تواصل بلمسة واحدة"
+        ]
+      }
+    },
+    {
+      "id": "gym",
+      "name": "GymFit",
+      "color": "#1f5fd1",
+      "ink": "#ffffff",
+      "goal": "bookings",
+      "url": "https://gymfit.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Salle de sport",
+        "en": "Gym",
+        "ar": "قاعة رياضية"
+      },
+      "line": {
+        "fr": "Des essais réservés en ligne.",
+        "en": "Free trials booked online.",
+        "ar": "حصص تجريبية تحجز عبر الإنترنت."
+      },
+      "gets": {
+        "fr": [
+          "Un essai réservé sur un cours",
+          "Les formules et les horaires femmes",
+          "Les demandes dans un seul écran"
+        ],
+        "en": [
+          "A trial booked on a class",
+          "Plans and women’s hours",
+          "All requests on one screen"
+        ],
+        "ar": [
+          "حصة تجريبية محجوزة في درس",
+          "الاشتراكات وأوقات النساء",
+          "كل الطلبات في شاشة واحدة"
+        ]
+      }
+    }
+  ]
+}

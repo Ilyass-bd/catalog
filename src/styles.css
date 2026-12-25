@@ -1,0 +1,74 @@
+/* A pick-your-business counter on top, then a street of shopfronts, each in its site's own colours.
+   Logical properties keep Arabic mirrored. */
+:root { --bg: #f7f6fb; --ink: #17142b; --muted: #524e68; --card: #fff; --edge: #d8d5e6; color-scheme: light; }
+:root[data-theme="dark"] { --bg: #13121a; --ink: #f2f1f8; --muted: #b5b2c6; --card: #1e1c28; --edge: #383548; color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font: 400 17px/1.55 'Figtree Variable', 'Readex Pro Variable', sans-serif; overflow-x: clip; }
+h1, h2, h3, .me { font-family: 'Bricolage Grotesque Variable', 'Readex Pro Variable', sans-serif; }
+h1, .big { font-weight: 200; line-height: 1.05; text-wrap: balance; }
+h1 { font-size: clamp(38px, 6vw, 72px); }
+h1 strong, .big strong { display: block; font-weight: 800; }
+h1 strong { font-size: 1.25em; }
+.big { font-size: clamp(32px, 5vw, 56px); }
+[dir="rtl"] h1, [dir="rtl"] .big { line-height: 1.35; font-weight: 300; }
+h2 { font-size: 26px; line-height: 1.2; }
+h3 { font-size: 24px; line-height: 1.2; font-weight: 700; }
+a { color: inherit; }
+ul { list-style: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid #4f7dff; outline-offset: 3px; }
+main:focus { outline: none; }
+.skip { position: absolute; inset-inline-start: 12px; top: -80px; z-index: 3; padding: 12px 16px; border-radius: 8px; background: var(--ink); color: var(--bg); }
+.skip:focus { top: 12px; }
+
+.wrap, .top { width: min(1120px, 100% - 32px); margin-inline: auto; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding-block: 14px; }
+.me { display: flex; align-items: center; gap: 10px; font-weight: 800; line-height: 1.2; font-size: 16px; }
+.me small { display: block; font: 400 12px/1.4 'Figtree Variable', 'Readex Pro Variable', sans-serif; color: var(--muted); }
+.tools { display: flex; align-items: center; gap: 6px; margin-inline-start: auto; }
+.languages { display: flex; border: 1.5px solid var(--edge); border-radius: 40px; padding: 2px; }
+.languages button { min-height: 40px; min-width: 40px; border-radius: 40px; font-size: 14px; }
+.languages [aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.theme { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--edge); display: grid; place-items: center; }
+
+main > section { padding-block: clamp(28px, 6vw, 72px); }
+.pick { padding-block-start: 12px; }
+.trades, .goals { display: flex; flex-wrap: wrap; gap: 8px; }
+.trades { margin-block: 18px; }
+.trades button { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 2px solid var(--edge); border-radius: 40px; font-weight: 700; font-size: 15px; }
+.trades button::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 1px var(--muted); }
+.trades [aria-pressed="true"] { background: var(--c); color: var(--i); border-color: var(--c); }
+.trades [aria-pressed="true"]::before { background: var(--i); box-shadow: none; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: clamp(14px, 4vw, 48px); align-items: center; background: var(--c); color: var(--i); border-radius: 26px; padding: clamp(14px, 4vw, 40px); }
+.stage img, .street img { width: 100%; height: auto; aspect-ratio: 39 / 80; object-fit: cover; object-position: top; border: 5px solid #111; border-radius: 22px; }
+.stage img { max-width: 260px; justify-self: center; animation: show .3s ease-out; }
+@keyframes show { from { opacity: 0; transform: translateY(10px); } }
+.stage h2 { font-weight: 800; margin-bottom: 8px; }
+.stage li { padding-block: 9px; border-top: 1px solid color-mix(in srgb, var(--i) 30%, transparent); font-size: 15px; line-height: 1.4; }
+.solid, .line { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 18px; border-radius: 40px; font-weight: 800; text-decoration: none; text-align: center; line-height: 1.25; margin-top: 10px; }
+.solid { background: var(--ink); color: var(--bg); }
+.line { border: 2px solid currentColor; }
+.stage .solid { background: var(--i); color: var(--c); }
+
+.missing { margin-block: 18px 10px; font-weight: 700; }
+.goals button { min-height: 44px; padding: 0 16px; border-radius: 40px; background: var(--card); border: 2px solid var(--edge); font-weight: 700; font-size: 15px; }
+.goals [aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.street { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); margin-top: 24px; }
+.street li { --scallop: var(--bg); position: relative; display: flex; justify-content: space-between; gap: 14px; height: 250px; overflow: hidden; background: var(--c) radial-gradient(circle at 16px 0, var(--scallop) 14px, transparent 15px) 0 0 / 32px 16px repeat-x; color: var(--i); padding: 38px max(20px, 5%) 0; }
+.street p { margin-block: 8px 14px; max-width: 22ch; line-height: 1.4; }
+.street a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border: 2px solid currentColor; border-radius: 40px; font-weight: 800; text-decoration: none; }
+.street img { flex: none; width: 140px; height: 290px; align-self: flex-start; transform: rotate(3deg); }
+[dir="rtl"] .street img { transform: rotate(-3deg); }
+
+.contact p { max-width: 46ch; margin-block: 12px 8px; }
+.contact div { display: flex; flex-wrap: wrap; gap: 0 12px; }
+footer { border-top: 1px solid var(--edge); padding-block: 18px 32px; color: var(--muted); font-size: 14px; }
+
+@media (hover: hover) {
+  .solid:hover { filter: brightness(1.2); }
+  .street a:hover, .line:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
+  .trades button:hover:not([aria-pressed="true"]), .goals button:hover:not([aria-pressed="true"]) { border-color: var(--ink); }
+}
+@media (max-width: 380px) { .stage { grid-template-columns: minmax(0, 1fr); } .stage img { max-width: 210px; } .street li { padding-inline: 16px; } .street img { width: 116px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .stage img { animation: none; } }

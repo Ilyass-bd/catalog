@@ -1,0 +1,38 @@
+# Catalog
+
+The home page that presents the seven demo sites. French, English and Arabic, light and dark, made for phones first.
+
+Live: https://ilyass-sites.ilyass-bd.workers.dev
+
+![Home](screenshots/home.png)
+
+## The seven sites
+
+| Site | Demo | Code |
+|---|---|---|
+| Abrar Coffee | https://abrar-coffee.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/coffee-shop |
+| AB Cosmetics | https://ab-cosmetics.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/ab-cosmetics |
+| Electrotech | https://electrotech.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/electrotech |
+| Pharmacie Abrar | https://pharmacie-abrar.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/pharmacie-abrar |
+| Snack Lmenzeh | https://smart-restaurant.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/smart-restaurant |
+| AccOffice | https://accoffice.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/AccOffice |
+| GymFit | https://gymfit.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/GymFit |
+
+## Change it
+
+Everything is in `site.config.json`: your name, WhatsApp number, email, and each site's name, colours, texts and demo address. The email button appears only when an email is filled in. Screenshots are in `public/shots/`.
+
+## Run it
+
+```
+npm install
+npm run dev
+```
+
+`npm test` checks that every site is complete in the three languages.
+
+## Put it online (free, Cloudflare)
+
+```
+npm run deploy
+```
