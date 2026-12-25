@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Huit sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport et motos.",
-    "en": "Eight demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym and a motorcycle shop.",
-    "ar": "ثمانية مواقع تجريبية لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية."
+    "fr": "Neuf sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos et voitures.",
+    "en": "Nine demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop and a car dealer.",
+    "ar": "تسعة مواقع تجريبية لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -290,6 +290,41 @@
           "تجارب قيادة تحجز عبر الإنترنت",
           "أسئلة عن طراز محدد عبر واتساب",
           "مقارنة بين دراجتين"
+        ]
+      }
+    },
+    {
+      "id": "auto",
+      "name": "Abrar Auto",
+      "color": "#bfe0ff",
+      "ink": "#10202f",
+      "goal": "bookings",
+      "url": "https://abrar-auto.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Voitures d’occasion",
+        "en": "Used cars",
+        "ar": "سيارات مستعملة"
+      },
+      "line": {
+        "fr": "Une voiture à la fois, en grand.",
+        "en": "One car at a time, up close.",
+        "ar": "كل سيارة بصورة كبيرة."
+      },
+      "gets": {
+        "fr": [
+          "Des visites réservées en ligne",
+          "Année, km et prix visibles",
+          "Des questions par WhatsApp"
+        ],
+        "en": [
+          "Visits booked online",
+          "Year, km and price in view",
+          "Questions on WhatsApp"
+        ],
+        "ar": [
+          "زيارات تحجز عبر الإنترنت",
+          "السنة والكيلومترات والثمن ظاهرة",
+          "أسئلة عبر واتساب"
         ]
       }
     }
