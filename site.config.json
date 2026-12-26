@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Dix sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures et location de voitures.",
-    "en": "Ten demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer and a car rental.",
-    "ar": "عشرة مواقع تجريبية لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء."
+    "fr": "Onze sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures et vêtements.",
+    "en": "Eleven demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental and a clothes shop.",
+    "ar": "أحد عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -360,6 +360,41 @@
           "الثمن الإجمالي قبل الاتصال",
           "جدول للسيارات المكراة",
           "بدون حجز مزدوج"
+        ]
+      }
+    },
+    {
+      "id": "clothes",
+      "name": "Clothea",
+      "color": "#b3112a",
+      "ink": "#ffffff",
+      "goal": "orders",
+      "url": "https://clothea.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Vêtements et chaussures",
+        "en": "Clothes and shoes",
+        "ar": "ملابس وأحذية"
+      },
+      "line": {
+        "fr": "Votre taille d’abord, le reste suit.",
+        "en": "Your size first, the rest follows.",
+        "ar": "مقاسكم أولا، ثم الباقي."
+      },
+      "gets": {
+        "fr": [
+          "Des commandes payées à la livraison",
+          "Des promos qui s’arrêtent seules",
+          "Des réclamations suivies"
+        ],
+        "en": [
+          "Orders paid on delivery",
+          "Offers that end on their own",
+          "Complaints followed up"
+        ],
+        "ar": [
+          "طلبات تدفع عند الاستلام",
+          "عروض تنتهي تلقائيا",
+          "متابعة الشكايات"
         ]
       }
     }
