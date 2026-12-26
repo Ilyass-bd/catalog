@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Douze sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements et maison d’hôtes.",
-    "en": "Twelve demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop and a guesthouse.",
-    "ar": "اثنا عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة."
+    "fr": "Treize sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes et agence immobilière.",
+    "en": "Thirteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse and an estate agency.",
+    "ar": "ثلاثة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -430,6 +430,41 @@
           "طلبات بدون عمولة",
           "السعر الإجمالي قبل الحجز",
           "بدون حجز مزدوج"
+        ]
+      }
+    },
+    {
+      "id": "immo",
+      "name": "Immovizo",
+      "color": "#000000",
+      "ink": "#ffffff",
+      "goal": "visits",
+      "url": "https://immovizo.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Agence immobilière",
+        "en": "Estate agency",
+        "ar": "وكالة عقارية"
+      },
+      "line": {
+        "fr": "Les biens sur la carte, la visite en ligne.",
+        "en": "Homes on a map, visits booked online.",
+        "ar": "المساكن على الخريطة والزيارة عبر الإنترنت."
+      },
+      "gets": {
+        "fr": [
+          "Des demandes de visite à toute heure",
+          "La recherche sur une carte",
+          "Le coût du premier jour affiché"
+        ],
+        "en": [
+          "Visit requests at any hour",
+          "Search on a map",
+          "First-day costs shown"
+        ],
+        "ar": [
+          "طلبات الزيارة في أي وقت",
+          "البحث على الخريطة",
+          "تكاليف اليوم الأول ظاهرة"
         ]
       }
     }
