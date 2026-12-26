@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import config from '../site.config.json'
 import { strings } from './i18n.js'
 
@@ -9,6 +9,7 @@ const firstLang = () => [read('catalog-lang'), ...navigator.languages].map((c) =
 const firstDark = () => (read('catalog-theme') ?? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark'
 
 const whatsapp = (text) => `https://wa.me/${config.whatsappNumber.replace(/\D/g, '')}?text=${encodeURIComponent(text)}`
+const mail = (subject, body) => `mailto:${config.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 const shot = (site) => `${import.meta.env.BASE_URL}shots/${site.id}.webp`
 
 export default function App() {
@@ -16,9 +17,14 @@ export default function App() {
   const [dark, setDark] = useState(firstDark)
   const [chosen, setChosen] = useState('restaurant')
   const [goal, setGoal] = useState('all')
+  const [copied, setCopied] = useState(false)
+  const ask = useRef(null)
   const t = strings[lang]
   const site = config.sites.find((s) => s.id === chosen)
-  const want = (s) => whatsapp(t.helloSite.replace('{n}', config.name).replace('{s}', s.name))
+  const hello = t.hello.replace('{n}', config.name)
+  const helloSite = t.helloSite.replace('{n}', config.name).replace('{s}', site.name)
+  const subjectSite = t.subjectSite.replace('{s}', site.name)
+  const copy = () => navigator.clipboard.writeText(config.email).then(() => setCopied(true), () => {})
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -59,7 +65,7 @@ export default function App() {
               <h2><bdi>{site.name}</bdi></h2>
               <ul>{site.gets[lang].map((g) => <li key={g}>{g}</li>)}</ul>
               <a className="solid" href={site.url} target="_blank" rel="noreferrer">{t.demo}</a>
-              <a className="line" href={want(site)} target="_blank" rel="noreferrer">{t.same}</a>
+              <button className="line" aria-haspopup="dialog" onClick={() => { setCopied(false); ask.current.showModal() }}>{t.same}</button>
             </div>
           </div>
         </section>
@@ -90,11 +96,23 @@ export default function App() {
           <h2 id="contact-title" className="big">{t.contact} <strong>{t.contactBold}</strong></h2>
           <p>{t.contactText}</p>
           <div>
-            <a className="solid" href={whatsapp(t.hello.replace('{n}', config.name))} target="_blank" rel="noreferrer">{t.whatsapp}</a>
-            {config.email && <a className="line" href={`mailto:${config.email}`}>{t.email}</a>}
+            <a className="solid" href={whatsapp(hello)} target="_blank" rel="noreferrer">{t.whatsapp}</a>
+            {config.email && <a className="line" href={mail(t.subject, hello)}>{t.email}</a>}
           </div>
         </section>
       </main>
+      <dialog ref={ask} className="ask" aria-labelledby="ask-title" onClick={(e) => { if (e.target === e.currentTarget) e.currentTarget.close() }}>
+        <div>
+          <h2 id="ask-title">{t.how}</h2>
+          <p>{subjectSite}</p>
+          <a className="solid" href={whatsapp(helloSite)} target="_blank" rel="noreferrer" onClick={() => ask.current.close()}>{t.whatsapp}</a>
+          {config.email && <>
+            <a className="line" href={mail(subjectSite, helloSite)}>{t.email}</a>
+            <p className="address"><bdi dir="ltr">{config.email}</bdi><button onClick={copy}>{copied ? t.copied : t.copy}</button></p>
+          </>}
+          <button className="close" onClick={() => ask.current.close()}>{t.close}</button>
+        </div>
+      </dialog>
       <footer className="wrap">{t.sample}</footer>
     </>
   )
