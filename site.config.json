@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Onze sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures et vêtements.",
-    "en": "Eleven demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental and a clothes shop.",
-    "ar": "أحد عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس."
+    "fr": "Douze sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements et maison d’hôtes.",
+    "en": "Twelve demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop and a guesthouse.",
+    "ar": "اثنا عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -395,6 +395,41 @@
           "طلبات تدفع عند الاستلام",
           "عروض تنتهي تلقائيا",
           "متابعة الشكايات"
+        ]
+      }
+    },
+    {
+      "id": "riad",
+      "name": "Riad Fnar",
+      "color": "#12473c",
+      "ink": "#ffffff",
+      "goal": "bookings",
+      "url": "https://riad-fnar.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Riad et maison d’hôtes",
+        "en": "Riad and guesthouse",
+        "ar": "رياض ودار ضيافة"
+      },
+      "line": {
+        "fr": "Les chambres libres s’allument.",
+        "en": "Free rooms light up.",
+        "ar": "الغرف المتاحة تضيء."
+      },
+      "gets": {
+        "fr": [
+          "Des demandes sans commission",
+          "Le prix total avant de réserver",
+          "Jamais deux fois la même nuit"
+        ],
+        "en": [
+          "Requests with no commission",
+          "The total price before booking",
+          "No double booking"
+        ],
+        "ar": [
+          "طلبات بدون عمولة",
+          "السعر الإجمالي قبل الحجز",
+          "بدون حجز مزدوج"
         ]
       }
     }
