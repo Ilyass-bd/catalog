@@ -10,7 +10,7 @@ Live: https://ilyass-sites.ilyass-bd.workers.dev
 
 | Site | Demo | Code |
 |---|---|---|
-| Abrar Coffee | https://abrar-coffee.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/coffee-shop |
+| Qahwa Lik | https://qahwa-lik.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/coffee-shop |
 | AB Cosmetics | https://ab-cosmetics.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/ab-cosmetics |
 | Electrotech | https://electrotech.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/electrotech |
 | Pharmacie Abrar | https://pharmacie-abrar.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/pharmacie-abrar |

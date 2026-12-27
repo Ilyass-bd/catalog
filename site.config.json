@@ -15,11 +15,11 @@
   "sites": [
     {
       "id": "coffee",
-      "name": "Abrar Coffee",
+      "name": "Qahwa Lik",
       "color": "#3b2117",
       "ink": "#f7d9bf",
       "goal": "orders",
-      "url": "https://abrar-coffee.ilyass-bd.workers.dev",
+      "url": "https://qahwa-lik.ilyass-bd.workers.dev",
       "trade": {
         "fr": "Café",
         "en": "Café",
