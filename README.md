@@ -13,11 +13,11 @@ Live: https://ilyass-sites.ilyass-bd.workers.dev
 | Qahwa Lik | https://qahwa-lik.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/coffee-shop |
 | AB Cosmetics | https://ab-cosmetics.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/ab-cosmetics |
 | Electrotech | https://electrotech.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/electrotech |
-| Pharmacie Abrar | https://pharmacie-abrar.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/pharmacie-abrar |
+| AB Pharmacie | https://ab-pharmacie.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/pharmacie-abrar |
 | Snack Lmenzeh | https://smart-restaurant.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/smart-restaurant |
 | AccOffice | https://accoffice.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/AccOffice |
 | GymFit | https://gymfit.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/GymFit |
-| Abrar Moto | https://abrar-moto.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/abrar-moto |
+| Moto House | https://moto-house.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/abrar-moto |
 | Abrar Auto | https://abrar-auto.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/abrar-auto |
 | Atlas Rent | https://atlas-rent.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/atlas-rent |
 | Clothea | https://clothea.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/clothea |

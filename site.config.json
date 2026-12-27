@@ -120,11 +120,11 @@
     },
     {
       "id": "pharmacy",
-      "name": "Pharmacie Abrar",
+      "name": "AB Pharmacie",
       "color": "#0d6b64",
       "ink": "#ffffff",
       "goal": "visits",
-      "url": "https://pharmacie-abrar.ilyass-bd.workers.dev",
+      "url": "https://ab-pharmacie.ilyass-bd.workers.dev",
       "trade": {
         "fr": "Pharmacie",
         "en": "Pharmacy",
@@ -260,11 +260,11 @@
     },
     {
       "id": "moto",
-      "name": "Abrar Moto",
+      "name": "Moto House",
       "color": "#111b3c",
       "ink": "#ffffff",
       "goal": "bookings",
-      "url": "https://abrar-moto.ilyass-bd.workers.dev",
+      "url": "https://moto-house.ilyass-bd.workers.dev",
       "trade": {
         "fr": "Motos",
         "en": "Motorcycles",
