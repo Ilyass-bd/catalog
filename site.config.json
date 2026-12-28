@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Dix-sept sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière, barbier, cabinet dentaire, auto-école et traiteur.",
-    "en": "Seventeen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency, a barbershop, a dental cabinet, a driving school and a caterer.",
-    "ar": "سبعة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق وعيادة أسنان ومدرسة تعليم السياقة وممون حفلات."
+    "fr": "Dix-huit sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière, barbier, cabinet dentaire, auto-école, traiteur et location de tenues.",
+    "en": "Eighteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency, a barbershop, a dental cabinet, a driving school, a caterer and an outfit rental shop.",
+    "ar": "ثمانية عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق وعيادة أسنان ومدرسة تعليم السياقة وممون حفلات ومحل كراء الألبسة."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -605,6 +605,41 @@
           "طلبات بالتاريخ وعدد المدعوين",
           "ثمن تقديري قبل المكالمة",
           "حفل واحد مؤكد في اليوم"
+        ]
+      }
+    },
+    {
+      "id": "farha",
+      "name": "Farha",
+      "color": "#0b0a08",
+      "ink": "#d9b45a",
+      "goal": "bookings",
+      "url": "https://farha.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Location de tenues",
+        "en": "Outfit rental",
+        "ar": "كراء الألبسة"
+      },
+      "line": {
+        "fr": "Votre tenue est-elle libre ce jour-là ?",
+        "en": "Is your outfit free that day?",
+        "ar": "هل لباسكم متاح ذلك اليوم؟"
+      },
+      "gets": {
+        "fr": [
+          "Des demandes avec date, taille et couleur",
+          "Un prix complet avant l’appel",
+          "Jamais deux fêtes pour la même tenue"
+        ],
+        "en": [
+          "Requests with date, size and colour",
+          "The full price before the call",
+          "Never one outfit for two parties"
+        ],
+        "ar": [
+          "طلبات بالتاريخ والمقاس واللون",
+          "الثمن الكامل قبل المكالمة",
+          "لا يُحجز لباس لحفلين"
         ]
       }
     }
