@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Treize sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes et agence immobilière.",
-    "en": "Thirteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse and an estate agency.",
-    "ar": "ثلاثة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية."
+    "fr": "Quatorze sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière et barbier.",
+    "en": "Fourteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency and a barbershop.",
+    "ar": "أربعة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -465,6 +465,41 @@
           "طلبات الزيارة في أي وقت",
           "البحث على الخريطة",
           "تكاليف اليوم الأول ظاهرة"
+        ]
+      }
+    },
+    {
+      "id": "barber",
+      "name": "Nassim Barber",
+      "color": "#1f3fd6",
+      "ink": "#ffffff",
+      "goal": "bookings",
+      "url": "https://nassim-barber.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Barbier",
+        "en": "Barbershop",
+        "ar": "حلاق"
+      },
+      "line": {
+        "fr": "Sans attendre, choisissez l’heure.",
+        "en": "No waiting, pick your time.",
+        "ar": "بلا انتظار، اختاروا الوقت."
+      },
+      "gets": {
+        "fr": [
+          "Des rendez-vous à toute heure",
+          "Les heures libres de chaque coiffeur",
+          "Un planning de la journée"
+        ],
+        "en": [
+          "Bookings at any hour",
+          "Free times for each barber",
+          "A day planner for the owner"
+        ],
+        "ar": [
+          "مواعيد في أي وقت",
+          "الأوقات المتاحة لكل حلاق",
+          "جدول اليوم لصاحب المحل"
         ]
       }
     }
