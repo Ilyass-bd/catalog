@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Seize sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière, barbier, cabinet dentaire et auto-école.",
-    "en": "Sixteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency, a barbershop, a dental cabinet and a driving school.",
-    "ar": "ستة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق وعيادة أسنان ومدرسة تعليم السياقة."
+    "fr": "Dix-sept sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière, barbier, cabinet dentaire, auto-école et traiteur.",
+    "en": "Seventeen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency, a barbershop, a dental cabinet, a driving school and a caterer.",
+    "ar": "سبعة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق وعيادة أسنان ومدرسة تعليم السياقة وممون حفلات."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -570,6 +570,41 @@
           "تسجيلات في أي وقت",
           "أثمنة ووثائق واضحة لكل رخصة",
           "تتبع ساعات كل متدرب"
+        ]
+      }
+    },
+    {
+      "id": "diafazone",
+      "name": "DiafaZone",
+      "color": "#8e1f3d",
+      "ink": "#ffffff",
+      "goal": "bookings",
+      "url": "https://diafazone.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Traiteur",
+        "en": "Caterer",
+        "ar": "ممون الحفلات"
+      },
+      "line": {
+        "fr": "Combien d’invités à votre fête ?",
+        "en": "How many guests at your party?",
+        "ar": "كم عدد المدعوين في حفلكم؟"
+      },
+      "gets": {
+        "fr": [
+          "Des demandes avec la date et le nombre",
+          "Un prix estimé avant l’appel",
+          "Une seule fête confirmée par jour"
+        ],
+        "en": [
+          "Requests with date and guest count",
+          "A price estimate before the call",
+          "Only one confirmed party a day"
+        ],
+        "ar": [
+          "طلبات بالتاريخ وعدد المدعوين",
+          "ثمن تقديري قبل المكالمة",
+          "حفل واحد مؤكد في اليوم"
         ]
       }
     }

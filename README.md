@@ -1,12 +1,12 @@
 # Catalog
 
-The home page that presents the sixteen demo sites. French, English and Arabic, light and dark, made for phones first.
+The home page that presents the seventeen demo sites. French, English and Arabic, light and dark, made for phones first.
 
 Live: https://ilyass-sites.ilyass-bd.workers.dev
 
 ![Home](screenshots/home.png)
 
-## The sixteen sites
+## The seventeen sites
 
 | Site | Demo | Code |
 |---|---|---|
@@ -26,6 +26,7 @@ Live: https://ilyass-sites.ilyass-bd.workers.dev
 | Nassim Barber | https://nassim-barber.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/nassim-barber |
 | Smilogia | https://smilogia.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/smilogia |
 | Permify | https://najah.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/auto-ecole-najah |
+| DiafaZone | https://diafazone.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/diafazone |
 
 ## Change it
 
