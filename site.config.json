@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Quatorze sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière et barbier.",
-    "en": "Fourteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency and a barbershop.",
-    "ar": "أربعة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق."
+    "fr": "Quinze sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière, barbier et cabinet dentaire.",
+    "en": "Fifteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency, a barbershop and a dental cabinet.",
+    "ar": "خمسة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق وعيادة أسنان."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -500,6 +500,41 @@
           "مواعيد في أي وقت",
           "الأوقات المتاحة لكل حلاق",
           "جدول اليوم لصاحب المحل"
+        ]
+      }
+    },
+    {
+      "id": "smilogia",
+      "name": "Smilogia",
+      "color": "#0b7a70",
+      "ink": "#ffffff",
+      "goal": "bookings",
+      "url": "https://smilogia.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Dentiste",
+        "en": "Dentist",
+        "ar": "طبيب أسنان"
+      },
+      "line": {
+        "fr": "Votre rendez-vous, noté en 1 minute.",
+        "en": "Your appointment, booked in 1 minute.",
+        "ar": "موعدكم في دقيقة واحدة."
+      },
+      "gets": {
+        "fr": [
+          "Des demandes à toute heure",
+          "Un bouton d’appel pour les urgences",
+          "La journée du cabinet en un écran"
+        ],
+        "en": [
+          "Requests at any hour",
+          "A call button for urgent pain",
+          "The cabinet’s day on one screen"
+        ],
+        "ar": [
+          "طلبات في أي وقت",
+          "زر اتصال للحالات المستعجلة",
+          "برنامج اليوم في شاشة واحدة"
         ]
       }
     }

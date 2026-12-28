@@ -1,12 +1,12 @@
 # Catalog
 
-The home page that presents the fourteen demo sites. French, English and Arabic, light and dark, made for phones first.
+The home page that presents the fifteen demo sites. French, English and Arabic, light and dark, made for phones first.
 
 Live: https://ilyass-sites.ilyass-bd.workers.dev
 
 ![Home](screenshots/home.png)
 
-## The fourteen sites
+## The fifteen sites
 
 | Site | Demo | Code |
 |---|---|---|
@@ -24,6 +24,7 @@ Live: https://ilyass-sites.ilyass-bd.workers.dev
 | Riad Fnar | https://riad-fnar.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/riad-fnar |
 | Immovizo | https://immovizo.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/immovizo |
 | Nassim Barber | https://nassim-barber.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/nassim-barber |
+| Smilogia | https://smilogia.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/smilogia |
 
 ## Change it
 
