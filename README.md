@@ -25,7 +25,7 @@ Live: https://ilyass-sites.ilyass-bd.workers.dev
 | Immovizo | https://immovizo.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/immovizo |
 | Nassim Barber | https://nassim-barber.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/nassim-barber |
 | Smilogia | https://smilogia.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/smilogia |
-| Auto-école Najah | https://najah.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/auto-ecole-najah |
+| Permify | https://najah.ilyass-bd.workers.dev | https://github.com/Ilyass-bd/auto-ecole-najah |
 
 ## Change it
 
