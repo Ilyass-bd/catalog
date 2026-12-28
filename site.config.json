@@ -6,9 +6,9 @@
     "ar": "مواقع ويب للمحلات"
   },
   "description": {
-    "fr": "Quinze sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière, barbier et cabinet dentaire.",
-    "en": "Fifteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency, a barbershop and a dental cabinet.",
-    "ar": "خمسة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق وعيادة أسنان."
+    "fr": "Seize sites de démonstration pour café, cosmétiques, électronique, pharmacie, snack, cabinet comptable, salle de sport, motos, voitures, location de voitures, vêtements, maison d’hôtes, agence immobilière, barbier, cabinet dentaire et auto-école.",
+    "en": "Sixteen demo websites for a café, cosmetics, electronics, a pharmacy, a snack bar, an accounting office, a gym, a motorcycle shop, a car dealer, a car rental, a clothes shop, a guesthouse, an estate agency, a barbershop, a dental cabinet and a driving school.",
+    "ar": "ستة عشر موقعا تجريبيا لمقهى ومستحضرات تجميل وإلكترونيات وصيدلية ومطعم وجبات ومكتب محاسبة وقاعة رياضية ومحل دراجات نارية ومعرض سيارات ووكالة كراء ومتجر ملابس ودار ضيافة ووكالة عقارية وحلاق وعيادة أسنان ومدرسة تعليم السياقة."
   },
   "whatsappNumber": "+212701146769",
   "email": "ilyass4work@gmail.com",
@@ -535,6 +535,41 @@
           "طلبات في أي وقت",
           "زر اتصال للحالات المستعجلة",
           "برنامج اليوم في شاشة واحدة"
+        ]
+      }
+    },
+    {
+      "id": "najah",
+      "name": "Auto-école Najah",
+      "color": "#1457c8",
+      "ink": "#ffffff",
+      "goal": "bookings",
+      "url": "https://najah.ilyass-bd.workers.dev",
+      "trade": {
+        "fr": "Auto-école",
+        "en": "Driving school",
+        "ar": "تعليم السياقة"
+      },
+      "line": {
+        "fr": "Quel permis voulez-vous ?",
+        "en": "Which licence do you want?",
+        "ar": "أي رخصة تريدون؟"
+      },
+      "gets": {
+        "fr": [
+          "Des inscriptions à toute heure",
+          "Prix et papiers clairs par permis",
+          "Le suivi des heures de chaque élève"
+        ],
+        "en": [
+          "Sign-ups at any hour",
+          "Clear prices and papers per licence",
+          "Each student’s driving hours"
+        ],
+        "ar": [
+          "تسجيلات في أي وقت",
+          "أثمنة ووثائق واضحة لكل رخصة",
+          "تتبع ساعات كل متدرب"
         ]
       }
     }
